@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAKAR IMMO | Biens immobiliers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icone">🏠</div>
+        DAKAR<span>IMMO</span>
+      </a>
+      <ul class="nav-liens" id="navMenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="biens.html" class="actif">Biens immobiliers</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html" class="btn btn-accent" style="color:#fff; padding:10px 20px;">Nous contacter</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <h1>🏡 Nos Biens Immobiliers</h1>
+    <p>Découvrez toutes nos offres disponibles à Dakar et ses environs</p>
+  </section>
+
+  <div class="container">
+    <div class="filtres-biens">
+      <div class="filtre-groupe">
+        <label for="type">Type de bien</label>
+        <select id="type">
+          <option value="">Tous les types</option>
+          <option>Appartement</option>
+          <option>Villa</option>
+          <option>Studio</option>
+          <option>Terrain</option>
+          <option>Maison</option>
+        </select>
+      </div>
+      <div class="filtre-groupe">
+        <label for="localisation">Localisation</label>
+        <select id="localisation">
+          <option value="">Tous les quartiers</option>
+          <option>Dakar Plateau</option>
+          <option>Almadies</option>
+          <option>Sacré-Cœur</option>
+          <option>Diamniadio</option>
+          <option>Liberté 6</option>
+          <option>Guédiawaye</option>
+        </select>
+      </div>
+      <div class="filtre-groupe">
+        <label for="budget">Budget max (FCFA)</label>
+        <input type="number" id="budget" placeholder="Ex: 200000" />
+      </div>
+      <div>
+        <button class="btn btn-primaire" style="width:100%; padding:11px 20px;">🔍 Rechercher</button>
+      </div>
+    </div>
+  </div>
+
+ 
+  <section class="section-biens">
+    <div class="container">
+      <div class="grille-biens">
+
+    
+        <article class="carte-bien">
+          <div class="carte-bien-image">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=80" alt="Appartement Dakar Plateau" loading="lazy" />
+            <span class="badge-type">Appartement</span>
+            <span class="badge-prix">175 000 FCFA/mois</span>
+          </div>
+          <div class="carte-bien-corps">
+            <h3>Appartement à Dakar Plateau</h3>
+            <div class="localisation">📍 Dakar Plateau</div>
+            <p>Appartement de 3 pièces, proche des commerces et services.</p>
+            <div class="infos-bien">
+              <span class="info-item">🛏️ 3 pièces</span>
+              <span class="info-item">📐 85 m²</span>
+              <span class="info-item">🏢 3ème étage</span>
+            </div>
+            <a href="contact.html" class="btn btn-primaire">Voir détails</a>
+          </div>
+        </article>
+
+        <article class="carte-bien">
+          <div class="carte-bien-image">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Villa Almadies" loading="lazy" />
+            <span class="badge-type">Villa</span>
+            <span class="badge-prix">420000 FCFA/mois</span>
+          </div>
+          <div class="carte-bien-corps">
+            <h3>Villa aux Almadies</h3>
+            <div class="localisation">📍 Almadies</div>
+            <p>Villa spacieuse avec jardin, idéale pour une famille.</p>
+            <div class="infos-bien">
+              <span class="info-item">🛏️ 5 pièces</span>
+              <span class="info-item">📐 250 m²</span>
+              <span class="info-item">🌿 Jardin</span>
+            </div>
+            <a href="contact.html" class="btn btn-primaire">Voir détails</a>
+          </div>
+        </article>
+
+     
+        <article class="carte-bien">
+          <div class="carte-bien-image">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&q=80" alt="Studio Sacré-Cœur" loading="lazy" />
+            <span class="badge-type">Studio</span>
+            <span class="badge-prix">100000 FCFA/mois</span>
+          </div>
+          <div class="carte-bien-corps">
+            <h3>Studio à Sacré-Cœur</h3>
+            <div class="localisation">📍 Sacré-Cœur</div>
+            <p>Studio moderne tout équipé, idéal pour étudiant ou jeune actif.</p>
+            <div class="infos-bien">
+              <span class="info-item">🛏️ 1 pièce</span>
+              <span class="info-item">📐 35 m²</span>
+              <span class="info-item">⚡ Meublé</span>
+            </div>
+            <a href="contact.html" class="btn btn-primaire">Voir détails</a>
+          </div>
+        </article>
+
+     
+        <article class="carte-bien">
+          <div class="carte-bien-image">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Terrain Diamniadio" loading="lazy" />
+            <span class="badge-type">Terrain</span>
+            <span class="badge-prix">25 000 000 FCFA</span>
+          </div>
+          <div class="carte-bien-corps">
+            <h3>Terrain à Diamniadio</h3>
+            <div class="localisation">📍 Diamniadio</div>
+            <p>Terrain viabilisé dans une zone en plein développement.</p>
+            <div class="infos-bien">
+              <span class="info-item">📐 500 m²</span>
+              <span class="info-item">✅ Viabilisé</span>
+            </div>
+            <a href="contact.html" class="btn btn-primaire">Voir détails</a>
+          </div>
+        </article>
+
+        <article class="carte-bien">
+          <div class="carte-bien-image">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&q=80" alt="Appartement Liberté 6" loading="lazy" />
+            <span class="badge-type">Appartement</span>
+            <span class="badge-prix">90 000 FCFA/mois</span>
+          </div>
+          <div class="carte-bien-corps">
+            <h3>Appartement à Liberté 6</h3>
+            <div class="localisation">📍 Liberté 6</div>
+            <p>Appartement lumineux de 2 pièces dans un quartier calme.</p>
+            <div class="infos-bien">
+              <span class="info-item">🛏️ 2 pièces</span>
+              <span class="info-item">📐 55 m²</span>
+              <span class="info-item">☀️ Lumineux</span>
+            </div>
+            <a href="contact.html" class="btn btn-primaire">Voir détails</a>
+          </div>
+        </article>
+
+      
+        <article class="carte-bien">
+          <div class="carte-bien-image">
+            <img src="gallé.jpg" alt="Maison Guédiawaye" loading="lazy" />
+            <span class="badge-type">Maison</span>
+            <span class="badge-prix">150 000 FCFA/mois</span>
+          </div>
+          <div class="carte-bien-corps">
+            <h3>Maison à Guédiawaye</h3>
+            <div class="localisation">📍 Guédiawaye</div>
+            <p>Maison familiale avec cour, dans un quartier résidentiel.</p>
+            <div class="infos-bien">
+              <span class="info-item">🛏️ 4 pièces</span>
+              <span class="info-item">📐 140 m²</span>
+              <span class="info-item">🏡 Cour</span>
+            </div>
+            <a href="contact.html" class="btn btn-primaire">Voir détails</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-cta">
+    <div class="container">
+      <h2>Vous ne trouvez pas ce que vous cherchez ?</h2>
+      <p>Contactez-nous, nous trouverons le bien parfait selon vos critères.</p>
+      <div class="cta-boutons">
+        <a href="contact.html" class="btn btn-blanc">📞 Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer>
+    <div class="container">
+      <div class="footer-grille">
+        <div>
+          <div class="footer-logo"><div class="logo-icone">🏠</div>DAKARIMMO</div>
+          <p class="footer-description">Votre agence immobilière de confiance à Dakar. Achat, vente et location depuis 2014.</p>
+          <div class="reseaux">
+            <a href="#" class="reseau-lien">📘</a>
+            <a href="#" class="reseau-lien">📸</a>
+            <a href="#" class="reseau-lien">💼</a>
+            <a href="#" class="reseau-lien">📱</a>
+          </div>
+        </div>
+        <div class="footer-colonne">
+          <h4>Liens rapides</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="biens.html">Biens immobiliers</a></li>
+            <li><a href="services.html">Nos services</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-colonne">
+          <h4>Types de biens</h4>
+          <ul>
+            <li><a href="#">Appartements</a></li>
+            <li><a href="#">Villas</a></li>
+            <li><a href="#">Studios</a></li>
+            <li><a href="#">Terrains</a></li>
+            <li><a href="#">Maisons</a></li>
+          </ul>
+        </div>
+        <div class="footer-colonne">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">📍 <span>123 Almadies.BKS, Dakar</span></div>
+          <div class="footer-contact-item">📞 <span>+221 77 876 00 00</span></div>
+          <div class="footer-contact-item">✉️ <span>contact@dakarimmo.sn</span></div>
+          <div class="footer-contact-item">🕐 <span>Lun–Sam : 8h–18h</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas"><p>© 2026 DAKAR IMMO. Tous droits réservés.</p></div>
+  </footer>
+</body>
+</html>

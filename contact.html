@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAKAR IMMO | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icone">🏠</div>
+        DAKAR<span>IMMO</span>
+      </a>
+      <ul class="nav-liens" id="navMenu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="biens.html">Biens immobiliers</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html" class="btn btn-accent actif" style="color:#fff; padding:10px 20px;">Nous contacter</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  
+  <section class="page-hero">
+    <h1>📞 Contactez-nous</h1>
+    <p>Notre équipe est disponible pour répondre à toutes vos questions</p>
+  </section>
+
+ 
+  <section class="section-contact">
+    <div class="container">
+      <div class="contact-grid">
+
+       
+        <div class="contact-infos">
+          <h2>Parlons de votre projet</h2>
+          <p>Que vous souhaitiez acheter, vendre ou louer, contactez-nous et un conseiller vous rappellera dans les plus brefs délais.</p>
+
+          <div class="info-contact-item">
+            <div class="info-icone">📍</div>
+            <div>
+              <h4>Adresse</h4>
+              <p>123 Avenue Cheikh Anta Diop<br>Dakar Plateau, Sénégal</p>
+            </div>
+          </div>
+
+          <div class="info-contact-item">
+            <div class="info-icone">📞</div>
+            <div>
+              <h4>Téléphone</h4>
+              <p>+221 77 876 00 00<br>+221 77 000 00 00</p>
+            </div>
+          </div>
+
+          <div class="info-contact-item">
+            <div class="info-icone">✉️</div>
+            <div>
+              <h4>E-mail</h4>
+              <p>contact@dakarimmo.sn<br>info@dakarimmo.sn</p>
+            </div>
+          </div>
+
+          <!-- Horaires -->
+          <div class="horaires">
+            <h4>🕐 Horaires d'ouverture</h4>
+            <div class="horaire-ligne"><span>Lundi – Vendredi</span><span>08h00 – 18h00</span></div>
+            <div class="horaire-ligne"><span>Samedi</span><span>09h00 – 14h00</span></div>
+            <div class="horaire-ligne"><span>Dimanche</span><span>Fermé</span></div>
+          </div>
+        </div>
+
+       
+        <div class="formulaire-contact">
+          <h3>✉️ Envoyez-nous un message</h3>
+
+          <form action="#" method="POST" onsubmit="return handleSubmit(event)">
+
+            <div class="form-rangee">
+              <div class="form-groupe">
+                <label for="nom">Nom complet <span>*</span></label>
+                <input type="text" id="nom" name="nom" placeholder="Ex: Moussa Diallo" required />
+              </div>
+              <div class="form-groupe">
+                <label for="email">Adresse e-mail <span>*</span></label>
+                <input type="email" id="email" name="email" placeholder="exemple@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-rangee">
+              <div class="form-groupe">
+                <label for="telephone">Numéro de téléphone <span>*</span></label>
+                <input type="tel" id="telephone" name="telephone" placeholder="+221 77 000 00 00" required />
+              </div>
+              <div class="form-groupe">
+                <label for="type-demande">Type de demande <span>*</span></label>
+                <select id="type-demande" name="type-demande" required>
+                  <option value="">Sélectionnez...</option>
+                  <option>Achat d'un bien</option>
+                  <option>Location d'un bien</option>
+                  <option>Vente d'un bien</option>
+                  <option>Estimation de bien</option>
+                  <option>Conseil immobilier</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-rangee">
+              <div class="form-groupe">
+                <label for="budget">Budget (FCFA)</label>
+                <input type="number" id="budget" name="budget" placeholder="Ex: 150000" />
+              </div>
+              <div class="form-groupe">
+                <label for="localisation-souhaitee">Localisation souhaitée</label>
+                <input type="text" id="localisation-souhaitee" name="localisation" placeholder="Ex: Almadies, Plateau..." />
+              </div>
+            </div>
+
+            <div class="form-groupe">
+              <label for="message">Message <span>*</span></label>
+              <textarea id="message" name="message" placeholder="Décrivez votre projet immobilier en détail..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-envoyer">
+              📤 Envoyer le message
+            </button>
+
+          </form>
+
+          <div id="confirmation" style="display:none; margin-top:20px; padding:20px; background:#d1fae5; border-radius:8px; color:#065f46; font-family:'Montserrat',Arial,sans-serif; font-weight:600; text-align:center;">
+            ✅ Votre message a été envoyé avec succès ! Nous vous recontacterons dans les plus brefs délais.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <footer>
+    <div class="container">
+      <div class="footer-grille">
+        <div>
+          <div class="footer-logo"><div class="logo-icone">🏠</div>DAKARIMMO</div>
+          <p class="footer-description">Votre agence immobilière de confiance à Dakar depuis 2014.</p>
+          <div class="reseaux">
+            <a href="#" class="reseau-lien">📘</a>
+            <a href="#" class="reseau-lien">📸</a>
+            <a href="#" class="reseau-lien">💼</a>
+            <a href="#" class="reseau-lien">📱</a>
+          </div>
+        </div>
+        <div class="footer-colonne">
+          <h4>Liens rapides</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="biens.html">Biens immobiliers</a></li>
+            <li><a href="services.html">Nos services</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-colonne">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Location immobilière</a></li>
+            <li><a href="services.html">Vente de biens</a></li>
+            <li><a href="services.html">Achat accompagné</a></li>
+            <li><a href="services.html">Estimation de biens</a></li>
+            <li><a href="services.html">Conseil immobilier</a></li>
+          </ul>
+        </div>
+        <div class="footer-colonne">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">📍 <span>123 Almadies.BKS, Dakar</span></div>
+          <div class="footer-contact-item">📞 <span>+221 77 876 00 00</span></div>
+          <div class="footer-contact-item">✉️ <span>contact@dakarimmo.sn</span></div>
+          <div class="footer-contact-item">🕐 <span>Lun–Sam : 8h–18h</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas"><p>© 2026 DAKAR IMMO. Tous droits réservés.</p></div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    hamburger.addEventListener('click', () => navMenu.classList.toggle('ouvert'));
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('confirmation').style.display = 'block';
+      e.target.reset();
+      document.getElementById('confirmation').scrollIntoView({ behavior: 'smooth' });
+      return false;
+    }
+  </script>
+</body>
+</html>
